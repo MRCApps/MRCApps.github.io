@@ -83,6 +83,14 @@
       .step h3 { font-size: 16px; margin-bottom: 6px; }
       .step p { font-size: 14px; color: #9ca3af; }
 
+      /* Pricing */
+      .price-table { width: 100%; border-collapse: collapse; margin: 0 auto; max-width: 880px; font-size: 14.5px; }
+      .price-table th, .price-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #2a2a2a; color: #9ca3af; vertical-align: top; }
+      .price-table th { color: #f9fafb; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; }
+      .price-table td.price { color: #ef4444; font-weight: 800; white-space: nowrap; }
+      .price-table .hrs { display: block; font-size: 12.5px; color: #6b7280; font-weight: 400; margin-top: 4px; }
+      .price-note { text-align: center; color: #6b7280; font-size: 13px; max-width: 640px; margin: 22px auto 0; }
+
       /* Stats */
       .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; text-align: center; }
       .stat { padding: 18px; }
@@ -130,6 +138,7 @@
       </div>
       <div class="links">
         <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
         <a href="#how">How It Works</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -140,7 +149,7 @@
     <header class="wrap">
       <img class="hero-logo" src="" data-logo="1" alt="MRC Apps logo" />
       <span class="eyebrow">MRC Apps</span>
-      <h1>We build <span class="accent">solutions.</span></h1>
+      <h1>Solutions, built for <span class="accent">small business.</span></h1>
       <p class="sub">
         AI agents, automation, private AI systems, and hands-on tech help for small
         businesses and busy people. You describe the problem, I build the solution.
@@ -238,9 +247,56 @@
           <div class="step">
             <div class="num">4</div>
             <h3>Care Plan</h3>
-            <p>Optional ongoing support so the system keeps running, and your team keeps getting value, month after month.</p>
+            <p>Optional ongoing support that keeps the system running. Every install ships with a heartbeat: when something breaks, I usually know before you do. Your monthly evidence report shows exactly what it saved you.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <h2>Calculated pricing</h2>
+        <p class="section-sub">
+          Every price is the hours a job takes, times my posted rate of $92 an hour.
+          The hours are on every line. Do the math, question it, bring it to the call.
+        </p>
+        <table class="price-table">
+          <tr><th>Service</th><th>Price</th><th>The math</th></tr>
+          <tr>
+            <td>AI Quick-Start Session<span class="hrs">One real problem worked live, plus a written plan you keep either way.</span></td>
+            <td class="price">$322</td>
+            <td>3.5 hours<span class="hrs">1 prep + 2 live + 0.5 written plan</span></td>
+          </tr>
+          <tr>
+            <td>Email &amp; Attachment Sorting<span class="hrs">Hometown $598 founding / $736 standard. Professional $1,104 founding / $1,472 standard. Full Practice from $2,484.</span></td>
+            <td class="price">from $598</td>
+            <td>6.5 to 27+ hours<span class="hrs">Backlog $92 per extra 5,000 items. Hardware at invoice plus $184 setup.</span></td>
+          </tr>
+          <tr>
+            <td>Private AI Setup<span class="hrs">Your own AI on your own hardware, trained and handed over.</span></td>
+            <td class="price">$1,472 to $3,496</td>
+            <td>16 to 38 hours<span class="hrs">16 workstation, 27 to 38 multi-seat or server</span></td>
+          </tr>
+          <tr>
+            <td>Custom Builds<span class="hrs">Agents, automations, integrations, small apps. Fixed quote before work starts.</span></td>
+            <td class="price">$1,472 minimum</td>
+            <td>16 to 53 hours typical<span class="hrs">Typical $2,944 to $4,876. Capped at $9,568.</span></td>
+          </tr>
+          <tr>
+            <td>Care Plans<span class="hrs">Monthly evidence report included: hours saved, items sorted, uptime, one suggestion.</span></td>
+            <td class="price">$184 / $368 / $736 per month</td>
+            <td>2 / 4 / 8 hours per month<span class="hrs">Watch / Care / Partner. Months 1 through 3 included with every install.</span></td>
+          </tr>
+          <tr>
+            <td>Hosted Bot + Report Card<span class="hrs">I host it, watch the heartbeat, and send the report.</span></td>
+            <td class="price">$115 to $138 per month</td>
+            <td>1 to 1.5 hours per month<span class="hrs">Plus infrastructure at my cost</span></td>
+          </tr>
+        </table>
+        <p class="price-note">
+          Founding rates on the email sorter are for the first clients in each tier.
+          The first conversation is always free, every time.
+        </p>
       </div>
     </section>
 
@@ -250,20 +306,20 @@
         <p class="section-sub">Work that's already running, at scale, today.</p>
         <div class="stats">
           <div class="stat">
+            <div class="big">11 yrs</div>
+            <div class="label">of military service</div>
+          </div>
+          <div class="stat">
+            <div class="big">9 yrs</div>
+            <div class="label">as the owner-operator of a construction and consulting business</div>
+          </div>
+          <div class="stat">
+            <div class="big">$1M+</div>
+            <div class="label">first-year sales at the retail company I co-founded, with AI alongside the whole way</div>
+          </div>
+          <div class="stat">
             <div class="big">60+</div>
             <div class="label">custom bots and AI agents built and deployed</div>
-          </div>
-          <div class="stat">
-            <div class="big">23</div>
-            <div class="label">Discord servers run, 150k+ members, Official Discord Partner</div>
-          </div>
-          <div class="stat">
-            <div class="big">12+</div>
-            <div class="label">projects launched, including 14 token-gated server builds</div>
-          </div>
-          <div class="stat">
-            <div class="big">3 yrs</div>
-            <div class="label">running mission-critical computer systems for the U.S. Air Force</div>
           </div>
         </div>
       </div>
@@ -286,15 +342,15 @@
             <p>
               I'm Michael Capps, founder of MRC Apps. Before this I co-founded and helped
               build a four-location retail company past $1M in first-year sales, with AI
-              alongside me the whole way. MRC Apps is the tech twin of The Hired Hands, the
-              East Tennessee company built on "one call for anything farming."
-              Same promise, different terrain.
+              alongside me the whole way. MRC Apps is where that path lands: real systems for small businesses, built by
+              someone who has run them. I know what a lost hour costs, because I've paid it.
+              Everything I build is aimed at giving you yours back.
             </p>
           </div>
           <div class="about-card">
             <h3>Good to know</h3>
             <ul>
-              <li>Remote-first. On-site visits available in East Tennessee when the job needs hands.</li>
+              <li>Remote-first. On-site across East Tennessee, including Knoxville, Maryville, Alcoa, Oak Ridge, Farragut, and Sevierville, when the job needs hands.</li>
               <li>Free initial consultation, every time.</li>
               <li>Fixed quotes before work begins.</li>
               <li>Test-gated delivery. Nothing ships until it works.</li>
