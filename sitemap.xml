@@ -1,15 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://mrcapps.net/</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://mrcapps.net/email-sorting.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://mrcapps.net/private-ai.html</loc><lastmod>2026-12-08</lastmod></url>
-<url><loc>https://mrcapps.net/ai-consulting.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url>
-    <loc>https://mrcapps.net/web3.html</loc>
-  </url>
-<url><loc>https://mrcapps.net/automation.html</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://mrcapps.net/websites.html</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://mrcapps.net/self-hosting.html</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://mrcapps.net/tech-setup.html</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://mrcapps.net/fixes.html</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://mrcapps.net/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/email-sorting.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/private-ai.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/ai-consulting.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/web3.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/automation.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/websites.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/self-hosting.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/tech-setup.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/fixes.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://mrcapps.net/privacy.html</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
